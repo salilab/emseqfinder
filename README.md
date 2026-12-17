@@ -15,7 +15,7 @@ the Electron Microscopy Data Bank (EMDB). For more information, see
 
 In addition to IMP's own dependencies, EMSequenceFinder also requires
 
- - The [STRIDE](https://webclu.bio.wzw.tum.de/stride/install.html)
+ - The [STRIDE](https://github.com/heiniglab/stride)
    command line tool for secondary structure prediction
  - The `mrcfile`, `scipy`, `scikit-learn`, `statsmodels`, `pandas`,
    and `tensorflow` Python packages
